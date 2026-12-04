@@ -22,6 +22,9 @@ public partial class MenuModal
     }
     private string GetMainStyle()
     {
-        return $"font-size: {FontSize}; color: {TextColor}; justify-content: center; white-space: nowrap;";
+        // Allow for the popup's 10px margins and 2px padding on each edge.
+        return $"font-size: {FontSize}; color: {TextColor}; justify-content: center; white-space: nowrap; "
+            + "max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); "
+            + "overflow-y: auto; overscroll-behavior-y: contain; touch-action: pan-y pinch-zoom;";
     }
 }
