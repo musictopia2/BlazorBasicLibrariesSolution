@@ -17,7 +17,7 @@
     <SupportedPlatform Include="browser" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Musictopia2.CommonBasicLibraries" Version="11.0.1" />
+    <PackageReference Include="Musictopia2.CommonBasicLibraries" Version="11.0.12" />
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
   </ItemGroup>
   <ItemGroup>
@@ -30,7 +30,7 @@
     <None Include="Resources\generatedCssConfig.json" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Musictopia2.CssClassConstGenerator" Version="1.0.1" PrivateAssets="all" />
+    <PackageReference Include="Musictopia2.CssClassConstGenerator" Version="1.0.2" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
     <AdditionalFiles Include="Resources/**/*.xml" />
