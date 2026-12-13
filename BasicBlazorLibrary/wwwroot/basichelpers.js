@@ -54,9 +54,9 @@ export function scrollToTopElement(element) {
     
 }
 export function scrollToTopWindow() {
-    consol.log("scrollToTopWindow called");
     window.scrollTo(0, 0);
 }
+
 export function getbrowserheight() {
     return window.innerHeight;
 }
